@@ -1,0 +1,4 @@
+Dataset,Raw records,Clean records
+Customers,10050,10000
+Transactions,50100,49750
+Experiments,10030,9940

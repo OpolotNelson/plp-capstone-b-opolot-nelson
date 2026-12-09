@@ -1,0 +1,14 @@
+table,issue,rows_affected,action
+customers,Duplicate customer IDs,50,Removed duplicate customer records
+customers,Missing county,100,Replaced missing values with Unknown
+customers,Missing acquisition_channel,80,Replaced missing values with Unknown
+customers,Missing customer ID or invalid signup date,0,Removed records without essential identifiers or dates
+transactions,Duplicate transaction IDs,100,Removed duplicate transactions
+transactions,Missing or invalid essential fields,100,Removed incomplete transaction records
+transactions,Non-positive transaction amounts,100,Removed invalid amounts
+transactions,Invalid product categories,50,Removed invalid product categories
+transactions,Transactions before customer signup,0,Removed transactions occurring before signup
+experiments,Duplicate experiment customer records,30,Kept one experiment record per customer
+experiments,Invalid experiment group,20,Removed groups outside A and B
+experiments,Missing conversion outcome,40,Removed records with missing outcomes
+experiments,Invalid conversion values,0,Kept only binary conversion outcomes

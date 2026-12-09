@@ -1,0 +1,19 @@
+table,dimension,finding,status
+customers,Completeness,180 missing values,Issue detected
+customers,Uniqueness,50 duplicate customer IDs,Issue detected
+customers,Validity,0 invalid counties,Reviewed
+customers,Consistency,Customer IDs used as primary relationship key,Reviewed
+customers,Accuracy,Synthetic records; no independent real-world source for verification,Limitation
+customers,Timeliness,Signup dates checked against 2024-2025 generation period,Reviewed
+transactions,Completeness,100 missing values,Issue detected
+transactions,Uniqueness,100 duplicate transaction IDs,Issue detected
+transactions,Validity,100 non-positive amounts and 50 invalid products,Issue detected
+transactions,Consistency,0 transaction records with unmatched customer IDs,Reviewed
+transactions,Accuracy,Synthetic transaction values; no independent source for verification,Limitation
+transactions,Timeliness,Transaction dates checked against customer signup dates,Issue detected
+experiments,Completeness,40 missing values,Issue detected
+experiments,Uniqueness,30 duplicate customer records,Issue detected
+experiments,Validity,20 invalid experiment groups,Issue detected
+experiments,Consistency,Experiment customer IDs checked against customer table,Reviewed
+experiments,Accuracy,Synthetic experiment outcomes; no independent source for verification,Limitation
+experiments,Timeliness,Experiment table has no event date; timeliness cannot be assessed,Not applicable
