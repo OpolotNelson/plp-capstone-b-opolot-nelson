@@ -61,7 +61,6 @@ See `data/README.md` for further information about data generation and privacy.
 
 ## Repository Structure
 
-```text
 plp-capstone-b-opolot-nelson/
 │
 ├── README.md
@@ -79,23 +78,73 @@ plp-capstone-b-opolot-nelson/
 │       └── experiments.csv
 │
 ├── src/
+│   ├── README.md
 │   └── cleaning.py
 │
 ├── notebooks/
+│   ├── README.md
 │   ├── 01_cleaning.ipynb
 │   ├── 02_eda.ipynb
 │   └── 03_analysis.ipynb
 │
 ├── sql/
+│   ├── README.md
 │   └── queries.sql
 │
 └── reports/
+    ├── README.md
     ├── data_quality_audit.csv
     ├── cleaning_log.csv
     ├── data_quality_comparison.csv
+    ├── eda_customers_by_county.csv
+    ├── eda_customers_by_channel.csv
+    ├── eda_product_analysis.csv
+    ├── eda_county_performance.csv
+    ├── eda_channel_performance.csv
+    ├── eda_monthly_trends.csv
+    ├── rfm_customer_segments.csv
+    ├── rfm_segment_summary.csv
+    ├── cohort_retention.csv
+    ├── eda_experiment_summary.csv
+    ├── eda_kpis.csv
+    ├── kpi_scorecard.csv
+    ├── sql_acquisition_performance.csv
+    ├── sql_county_performance.csv
+    ├── sql_product_performance.csv
+    ├── sql_monthly_trends.csv
+    ├── sql_high_value_customers.csv
+    ├── sql_channel_value.csv
+    ├── sql_county_rankings.csv
+    ├── sql_customer_frequency.csv
+    ├── experiment_conversion_results.csv
     ├── stakeholder_summary.xlsx
     ├── executive_findings.txt
+    ├── executive_summary.pdf
+    ├── visual_report.pdf
+    ├── slides.pdf
+    │
     └── figures/
+        ├── customers_by_county.png
+        ├── customers_by_channel.png
+        ├── transaction_amount_distribution.png
+        ├── transaction_value_by_product.png
+        ├── transaction_value_by_county.png
+        ├── transaction_value_by_channel.png
+        ├── monthly_transaction_trend.png
+        ├── rfm_customer_segments.png
+        ├── cohort_retention_heatmap.png
+        ├── experiment_conversion_rates.png
+        ├── monthly_transaction_value_analysis.png
+        ├── acquisition_channel_value_analysis.png
+        ├── county_value_analysis.png
+        ├── visual_county_performance.png
+        ├── visual_product_performance.png
+        ├── visual_monthly_trend.png
+        ├── visual_channel_performance.png
+        └── visual_experiment_conversion.png
+
+    └── PesaPap_Capstone_Presentation.pptx
+
 ```
 
 ## Analysis Workflow
@@ -135,17 +184,20 @@ Notebook: `notebooks/03_analysis.ipynb`
 - Conducted a chi-square test to evaluate experiment conversion differences.
 - Exported analysis tables and a stakeholder Excel report.
 
+
 ## Key Deliverables
 
-- Three reproducible Jupyter notebooks.
-- Raw and cleaned datasets.
+- Three reproducible Jupyter notebooks covering data cleaning, exploratory analysis and business analysis.
+- Synthetic raw and cleaned datasets.
 - Data quality audit and cleaning reports.
-- SQL analysis queries.
-- Customer segmentation and cohort retention analysis.
-- KPI scorecard.
-- Statistical experiment analysis.
-- Excel stakeholder report.
-- Executive findings and visualisations.
+- SQL queries and business performance analysis.
+- RFM customer segmentation and cohort retention analysis.
+- KPI scorecard and statistical experiment evaluation.
+- Excel stakeholder summary.
+- Executive findings report.
+- Executive summary PDF.
+- Visual analytics report PDF and supporting charts.
+- PowerPoint presentation (PPTX) and PDF version.
 
 ## Key Findings and Recommendations
 
